@@ -1,0 +1,10 @@
+cpu, 1796001 parameters, 99 train / 16 val locations
+/home/claude/p3/oct3/train.py:101: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  log["val"].append([log["step"], float(loss), v])
+step 250: loss 0.00291, val 29.37 dB, 186 s
+step 500: loss 0.00338, val 29.45 dB, 387 s
+step 750: loss 0.00329, val 29.58 dB, 589 s
+step 1000: loss 0.00331, val 29.54 dB, 770 s
+step 1250: loss 0.00332, val 29.48 dB, 962 s
+step 1500: loss 0.00559, val 29.62 dB, 1146 s

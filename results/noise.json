@@ -1,0 +1,95 @@
+{
+ "split": "train",
+ "sigma": 0.051963320061534146,
+ "correlation_at_lag_1": {
+  "axial (down)": 0.6737758202360916,
+  "lateral (across)": 0.4595468816148497
+ },
+ "correlation_at_lag_2": {
+  "axial (down)": 0.31270527428895395,
+  "lateral (across)": 0.11890360486557522
+ },
+ "white_fraction": 0.2071136056358845,
+ "sigma_by_brightness": [
+  {
+   "brightness": [
+    0,
+    0.02
+   ],
+   "n_pixels": 557162,
+   "sigma": 0.032192616142208245
+  },
+  {
+   "brightness": [
+    0.02,
+    0.05
+   ],
+   "n_pixels": 2681338,
+   "sigma": 0.04041162704379008
+  },
+  {
+   "brightness": [
+    0.05,
+    0.1
+   ],
+   "n_pixels": 2988325,
+   "sigma": 0.055670343375682295
+  },
+  {
+   "brightness": [
+    0.1,
+    0.2
+   ],
+   "n_pixels": 2317973,
+   "sigma": 0.06798777841973849
+  },
+  {
+   "brightness": [
+    0.2,
+    0.3
+   ],
+   "n_pixels": 711050,
+   "sigma": 0.057333291363164895
+  },
+  {
+   "brightness": [
+    0.3,
+    0.4
+   ],
+   "n_pixels": 640763,
+   "sigma": 0.04768285816401347
+  },
+  {
+   "brightness": [
+    0.4,
+    0.5
+   ],
+   "n_pixels": 595261,
+   "sigma": 0.045142025504913294
+  },
+  {
+   "brightness": [
+    0.5,
+    0.6
+   ],
+   "n_pixels": 530890,
+   "sigma": 0.04412444752684633
+  },
+  {
+   "brightness": [
+    0.6,
+    0.8
+   ],
+   "n_pixels": 575260,
+   "sigma": 0.04582681174729237
+  },
+  {
+   "brightness": [
+    0.8,
+    1.0
+   ],
+   "n_pixels": 180766,
+   "sigma": 0.04535066295303756
+  }
+ ]
+}

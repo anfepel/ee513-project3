@@ -1,0 +1,1009 @@
+/home/claude/p3/oct3/metrics.py:11: RuntimeWarning: divide by zero encountered in scalar divide
+  return float(10 * np.log10(data_range ** 2 / mse))
+subject06/loc01 0 {'input': 23.48, 'nlm': 27.7, 'bm3d': 27.92, 'n2n': 28.52, 'bm3d_psd': 30.22}
+subject06/loc01 1 {'nlm': 27.7, 'bm3d': 27.92, 'n2n': 28.52, 'bm3d_psd': 29.33}
+subject06/loc01 2 {'bm3d': 27.92, 'n2n': 28.52, 'bm3d_psd': 30.28}
+subject06/loc01 3 {'n2n': 28.52, 'bm3d_psd': 32.03}
+subject06/loc01 4 {'bm3d_psd': 32.46}
+subject06/loc01 5 {'bm3d_psd': 31.72}
+subject06/loc01 6 {'bm3d_psd': 32.2}
+subject06/loc01 7 {'bm3d_psd': 31.68}
+subject06/loc01 8 {'bm3d_psd': 31.48}
+subject06/loc02 0 {'bm3d_psd': 26.94}
+subject06/loc02 1 {'bm3d_psd': 29.03}
+subject06/loc02 2 {'bm3d_psd': 28.56}
+subject06/loc02 3 {'bm3d_psd': 29.58}
+subject06/loc02 4 {'bm3d_psd': 29.77}
+subject06/loc02 5 {'bm3d_psd': 30.57}
+subject06/loc02 6 {'bm3d_psd': 24.18}
+subject06/loc02 7 {'bm3d_psd': 25.29}
+subject06/loc02 8 {'bm3d_psd': 30.23}
+subject06/loc03 0 {'bm3d_psd': 32.07}
+subject06/loc03 1 {'bm3d_psd': 31.77}
+subject06/loc03 2 {'bm3d_psd': 31.57}
+subject06/loc03 3 {'bm3d_psd': 32.24}
+subject06/loc03 4 {'bm3d_psd': 32.02}
+subject06/loc03 5 {'bm3d_psd': 31.6}
+subject06/loc03 6 {'bm3d_psd': 30.74}
+subject06/loc03 7 {'bm3d_psd': 31.89}
+subject06/loc03 8 {'bm3d_psd': 31.38}
+subject06/loc04 0 {'bm3d_psd': 27.31}
+subject06/loc04 1 {'bm3d_psd': 26.66}
+subject06/loc04 2 {'bm3d_psd': 27.37}
+subject06/loc04 3 {'bm3d_psd': 28.64}
+subject06/loc04 4 {'bm3d_psd': 27.81}
+subject06/loc04 5 {'bm3d_psd': 26.85}
+subject06/loc04 6 {'bm3d_psd': 23.7}
+subject06/loc04 7 {'bm3d_psd': 24.85}
+subject06/loc04 8 {'bm3d_psd': 27.45}
+subject06/loc05 0 {'bm3d_psd': 31.94}
+subject06/loc05 1 {'bm3d_psd': 31.1}
+subject06/loc05 2 {'bm3d_psd': 30.99}
+subject06/loc05 3 {'bm3d_psd': 32.08}
+subject06/loc05 4 {'bm3d_psd': 31.9}
+subject06/loc05 5 {'bm3d_psd': 31.95}
+subject06/loc05 6 {'bm3d_psd': 30.76}
+subject06/loc05 7 {'bm3d_psd': 31.64}
+subject06/loc05 8 {'bm3d_psd': 31.26}
+subject06/loc06 0 {'bm3d_psd': 31.15}
+subject06/loc06 1 {'bm3d_psd': 32.31}
+subject06/loc01 0 {'bm3d_psd': 32.31}
+subject06/loc01 1 {'bm3d_psd': 32.31}
+subject06/loc01 2 {'bm3d_psd': 32.31}
+subject06/loc01 3 {'bm3d_psd': 32.31}
+subject06/loc01 4 {'bm3d_psd': 32.31}
+subject06/loc01 5 {'bm3d_psd': 32.31}
+subject06/loc01 6 {'bm3d_psd': 32.31}
+subject06/loc01 7 {'bm3d_psd': 32.31}
+subject06/loc01 8 {'bm3d_psd': 32.31}
+subject06/loc02 0 {'bm3d_psd': 32.31}
+subject06/loc02 1 {'bm3d_psd': 32.31}
+subject06/loc02 2 {'bm3d_psd': 32.31}
+subject06/loc02 3 {'bm3d_psd': 32.31}
+subject06/loc02 4 {'bm3d_psd': 32.31}
+subject06/loc02 5 {'bm3d_psd': 32.31}
+subject06/loc02 6 {'bm3d_psd': 32.31}
+subject06/loc02 7 {'bm3d_psd': 32.31}
+subject06/loc02 8 {'bm3d_psd': 32.31}
+subject06/loc03 0 {'bm3d_psd': 32.31}
+subject06/loc03 1 {'bm3d_psd': 32.31}
+subject06/loc03 2 {'bm3d_psd': 32.31}
+subject06/loc03 3 {'bm3d_psd': 32.31}
+subject06/loc03 4 {'bm3d_psd': 32.31}
+subject06/loc03 5 {'bm3d_psd': 32.31}
+subject06/loc03 6 {'bm3d_psd': 32.31}
+subject06/loc03 7 {'bm3d_psd': 32.31}
+subject06/loc03 8 {'bm3d_psd': 32.31}
+subject06/loc04 0 {'bm3d_psd': 32.31}
+subject06/loc04 1 {'bm3d_psd': 32.31}
+subject06/loc04 2 {'bm3d_psd': 32.31}
+subject06/loc04 3 {'bm3d_psd': 32.31}
+subject06/loc04 4 {'bm3d_psd': 32.31}
+subject06/loc04 5 {'bm3d_psd': 32.31}
+subject06/loc04 6 {'bm3d_psd': 32.31}
+subject06/loc04 7 {'bm3d_psd': 32.31}
+subject06/loc04 8 {'bm3d_psd': 32.31}
+subject06/loc05 0 {'bm3d_psd': 32.31}
+subject06/loc05 1 {'bm3d_psd': 32.31}
+subject06/loc05 2 {'bm3d_psd': 32.31}
+subject06/loc05 3 {'bm3d_psd': 32.31}
+subject06/loc05 4 {'bm3d_psd': 32.31}
+subject06/loc05 5 {'bm3d_psd': 32.31}
+subject06/loc05 6 {'bm3d_psd': 32.31}
+subject06/loc05 7 {'bm3d_psd': 32.31}
+subject06/loc05 8 {'bm3d_psd': 32.31}
+subject06/loc06 0 {'bm3d_psd': 32.31}
+subject06/loc06 1 {'bm3d_psd': 32.31}
+/home/claude/p3/oct3/metrics.py:11: RuntimeWarning: divide by zero encountered in scalar divide
+  return float(10 * np.log10(data_range ** 2 / mse))
+subject06/loc06 2 {'bm3d_psd': 32.24}
+subject06/loc06 3 {'bm3d_psd': 32.75}
+subject06/loc06 4 {'bm3d_psd': 32.34}
+subject06/loc06 5 {'bm3d_psd': 31.36}
+subject06/loc06 6 {'bm3d_psd': 32.39}
+subject06/loc06 7 {'bm3d_psd': 32.36}
+subject06/loc06 8 {'bm3d_psd': 33.12}
+subject06/loc07 0 {'bm3d_psd': 30.56}
+subject06/loc07 1 {'bm3d_psd': 31.38}
+subject06/loc07 2 {'bm3d_psd': 31.04}
+subject06/loc07 3 {'bm3d_psd': 31.24}
+subject06/loc07 4 {'bm3d_psd': 31.51}
+subject06/loc07 5 {'bm3d_psd': 30.75}
+subject06/loc07 6 {'bm3d_psd': 30.73}
+subject06/loc07 7 {'bm3d_psd': 31.81}
+subject06/loc07 8 {'bm3d_psd': 21.94}
+subject06/loc08 0 {'bm3d_psd': 30.69}
+subject06/loc08 1 {'bm3d_psd': 31.29}
+subject06/loc08 2 {'bm3d_psd': 31.43}
+subject06/loc08 3 {'bm3d_psd': 32.84}
+subject06/loc08 4 {'bm3d_psd': 32.22}
+subject06/loc08 5 {'bm3d_psd': 30.67}
+subject06/loc08 6 {'bm3d_psd': 31.65}
+subject06/loc08 7 {'bm3d_psd': 31.98}
+subject06/loc08 8 {'bm3d_psd': 31.27}
+subject06/loc09 0 {'bm3d_psd': 29.69}
+subject06/loc09 1 {'bm3d_psd': 29.3}
+subject06/loc09 2 {'bm3d_psd': 28.45}
+subject06/loc09 3 {'bm3d_psd': 28.82}
+subject06/loc09 4 {'bm3d_psd': 25.26}
+subject06/loc09 5 {'bm3d_psd': 23.76}
+subject06/loc09 6 {'bm3d_psd': 29.44}
+subject06/loc09 7 {'bm3d_psd': 28.5}
+subject06/loc09 8 {'bm3d_psd': 29.32}
+subject06/loc10 0 {'bm3d_psd': 30.67}
+subject06/loc10 1 {'bm3d_psd': 30.67}
+subject06/loc10 2 {'bm3d_psd': 30.39}
+subject06/loc10 3 {'bm3d_psd': 30.17}
+subject06/loc10 4 {'bm3d_psd': 28.33}
+subject06/loc10 5 {'bm3d_psd': 30.24}
+subject06/loc10 6 {'bm3d_psd': 28.59}
+subject06/loc10 7 {'bm3d_psd': 27.38}
+subject06/loc10 8 {'bm3d_psd': 28.37}
+subject06/loc11 0 {'bm3d_psd': 30.39}
+subject06/loc11 1 {'bm3d_psd': 30.53}
+subject06/loc11 2 {'bm3d_psd': 31.35}
+subject06/loc11 3 {'bm3d_psd': 31.58}
+subject06/loc11 4 {'bm3d_psd': 32.24}
+subject06/loc11 5 {'bm3d_psd': 31.59}
+subject06/loc11 6 {'bm3d_psd': 32.02}
+subject06/loc11 7 {'bm3d_psd': 32.22}
+subject06/loc11 8 {'bm3d_psd': 32.2}
+subject06/loc12 0 {'bm3d_psd': 31.48}
+subject06/loc12 1 {'bm3d_psd': 31.53}
+subject06/loc12 2 {'bm3d_psd': 30.94}
+subject06/loc12 3 {'bm3d_psd': 31.78}
+subject06/loc12 4 {'bm3d_psd': 31.87}
+subject06/loc12 5 {'bm3d_psd': 31.94}
+subject06/loc12 6 {'bm3d_psd': 31.84}
+subject06/loc12 7 {'bm3d_psd': 30.76}
+subject06/loc12 8 {'bm3d_psd': 30.79}
+subject06/loc13 0 {'bm3d_psd': 30.84}
+subject06/loc13 1 {'bm3d_psd': 29.58}
+subject06/loc13 2 {'bm3d_psd': 31.24}
+subject06/loc13 3 {'bm3d_psd': 30.78}
+subject06/loc13 4 {'bm3d_psd': 32.4}
+subject06/loc13 5 {'bm3d_psd': 31.75}
+subject06/loc13 6 {'bm3d_psd': 31.47}
+subject06/loc13 7 {'bm3d_psd': 31.47}
+subject06/loc13 8 {'bm3d_psd': 30.8}
+subject06/loc14 0 {'bm3d_psd': 29.94}
+subject06/loc14 1 {'bm3d_psd': 29.96}
+subject06/loc01 0 {'bm3d_psd': 29.96}
+subject06/loc01 1 {'bm3d_psd': 29.96}
+subject06/loc01 2 {'bm3d_psd': 29.96}
+subject06/loc01 3 {'bm3d_psd': 29.96}
+subject06/loc01 4 {'bm3d_psd': 29.96}
+subject06/loc01 5 {'bm3d_psd': 29.96}
+subject06/loc01 6 {'bm3d_psd': 29.96}
+subject06/loc01 7 {'bm3d_psd': 29.96}
+subject06/loc01 8 {'bm3d_psd': 29.96}
+subject06/loc02 0 {'bm3d_psd': 29.96}
+subject06/loc02 1 {'bm3d_psd': 29.96}
+subject06/loc02 2 {'bm3d_psd': 29.96}
+subject06/loc02 3 {'bm3d_psd': 29.96}
+subject06/loc02 4 {'bm3d_psd': 29.96}
+subject06/loc02 5 {'bm3d_psd': 29.96}
+subject06/loc02 6 {'bm3d_psd': 29.96}
+subject06/loc02 7 {'bm3d_psd': 29.96}
+subject06/loc02 8 {'bm3d_psd': 29.96}
+subject06/loc03 0 {'bm3d_psd': 29.96}
+subject06/loc03 1 {'bm3d_psd': 29.96}
+subject06/loc03 2 {'bm3d_psd': 29.96}
+subject06/loc03 3 {'bm3d_psd': 29.96}
+subject06/loc03 4 {'bm3d_psd': 29.96}
+subject06/loc03 5 {'bm3d_psd': 29.96}
+subject06/loc03 6 {'bm3d_psd': 29.96}
+subject06/loc03 7 {'bm3d_psd': 29.96}
+subject06/loc03 8 {'bm3d_psd': 29.96}
+subject06/loc04 0 {'bm3d_psd': 29.96}
+subject06/loc04 1 {'bm3d_psd': 29.96}
+subject06/loc04 2 {'bm3d_psd': 29.96}
+subject06/loc04 3 {'bm3d_psd': 29.96}
+subject06/loc04 4 {'bm3d_psd': 29.96}
+subject06/loc04 5 {'bm3d_psd': 29.96}
+subject06/loc04 6 {'bm3d_psd': 29.96}
+subject06/loc04 7 {'bm3d_psd': 29.96}
+subject06/loc04 8 {'bm3d_psd': 29.96}
+subject06/loc05 0 {'bm3d_psd': 29.96}
+subject06/loc05 1 {'bm3d_psd': 29.96}
+subject06/loc05 2 {'bm3d_psd': 29.96}
+subject06/loc05 3 {'bm3d_psd': 29.96}
+subject06/loc05 4 {'bm3d_psd': 29.96}
+subject06/loc05 5 {'bm3d_psd': 29.96}
+subject06/loc05 6 {'bm3d_psd': 29.96}
+subject06/loc05 7 {'bm3d_psd': 29.96}
+subject06/loc05 8 {'bm3d_psd': 29.96}
+subject06/loc06 0 {'bm3d_psd': 29.96}
+subject06/loc06 1 {'bm3d_psd': 29.96}
+subject06/loc06 2 {'bm3d_psd': 29.96}
+subject06/loc06 3 {'bm3d_psd': 29.96}
+subject06/loc06 4 {'bm3d_psd': 29.96}
+subject06/loc06 5 {'bm3d_psd': 29.96}
+subject06/loc06 6 {'bm3d_psd': 29.96}
+subject06/loc06 7 {'bm3d_psd': 29.96}
+subject06/loc06 8 {'bm3d_psd': 29.96}
+subject06/loc07 0 {'bm3d_psd': 29.96}
+subject06/loc07 1 {'bm3d_psd': 29.96}
+subject06/loc07 2 {'bm3d_psd': 29.96}
+subject06/loc07 3 {'bm3d_psd': 29.96}
+subject06/loc07 4 {'bm3d_psd': 29.96}
+subject06/loc07 5 {'bm3d_psd': 29.96}
+subject06/loc07 6 {'bm3d_psd': 29.96}
+subject06/loc07 7 {'bm3d_psd': 29.96}
+subject06/loc07 8 {'bm3d_psd': 29.96}
+subject06/loc08 0 {'bm3d_psd': 29.96}
+subject06/loc08 1 {'bm3d_psd': 29.96}
+subject06/loc08 2 {'bm3d_psd': 29.96}
+subject06/loc08 3 {'bm3d_psd': 29.96}
+subject06/loc08 4 {'bm3d_psd': 29.96}
+subject06/loc08 5 {'bm3d_psd': 29.96}
+subject06/loc08 6 {'bm3d_psd': 29.96}
+subject06/loc08 7 {'bm3d_psd': 29.96}
+subject06/loc08 8 {'bm3d_psd': 29.96}
+subject06/loc09 0 {'bm3d_psd': 29.96}
+subject06/loc09 1 {'bm3d_psd': 29.96}
+subject06/loc09 2 {'bm3d_psd': 29.96}
+subject06/loc09 3 {'bm3d_psd': 29.96}
+subject06/loc09 4 {'bm3d_psd': 29.96}
+subject06/loc09 5 {'bm3d_psd': 29.96}
+subject06/loc09 6 {'bm3d_psd': 29.96}
+subject06/loc09 7 {'bm3d_psd': 29.96}
+subject06/loc09 8 {'bm3d_psd': 29.96}
+subject06/loc10 0 {'bm3d_psd': 29.96}
+subject06/loc10 1 {'bm3d_psd': 29.96}
+subject06/loc10 2 {'bm3d_psd': 29.96}
+subject06/loc10 3 {'bm3d_psd': 29.96}
+subject06/loc10 4 {'bm3d_psd': 29.96}
+subject06/loc10 5 {'bm3d_psd': 29.96}
+subject06/loc10 6 {'bm3d_psd': 29.96}
+subject06/loc10 7 {'bm3d_psd': 29.96}
+subject06/loc10 8 {'bm3d_psd': 29.96}
+subject06/loc11 0 {'bm3d_psd': 29.96}
+subject06/loc11 1 {'bm3d_psd': 29.96}
+subject06/loc11 2 {'bm3d_psd': 29.96}
+subject06/loc11 3 {'bm3d_psd': 29.96}
+subject06/loc11 4 {'bm3d_psd': 29.96}
+subject06/loc11 5 {'bm3d_psd': 29.96}
+subject06/loc11 6 {'bm3d_psd': 29.96}
+subject06/loc11 7 {'bm3d_psd': 29.96}
+subject06/loc11 8 {'bm3d_psd': 29.96}
+subject06/loc12 0 {'bm3d_psd': 29.96}
+subject06/loc12 1 {'bm3d_psd': 29.96}
+subject06/loc12 2 {'bm3d_psd': 29.96}
+subject06/loc12 3 {'bm3d_psd': 29.96}
+subject06/loc12 4 {'bm3d_psd': 29.96}
+subject06/loc12 5 {'bm3d_psd': 29.96}
+subject06/loc12 6 {'bm3d_psd': 29.96}
+subject06/loc12 7 {'bm3d_psd': 29.96}
+subject06/loc12 8 {'bm3d_psd': 29.96}
+subject06/loc13 0 {'bm3d_psd': 29.96}
+subject06/loc13 1 {'bm3d_psd': 29.96}
+subject06/loc13 2 {'bm3d_psd': 29.96}
+subject06/loc13 3 {'bm3d_psd': 29.96}
+subject06/loc13 4 {'bm3d_psd': 29.96}
+subject06/loc13 5 {'bm3d_psd': 29.96}
+subject06/loc13 6 {'bm3d_psd': 29.96}
+subject06/loc13 7 {'bm3d_psd': 29.96}
+subject06/loc13 8 {'bm3d_psd': 29.96}
+subject06/loc14 0 {'bm3d_psd': 29.96}
+subject06/loc14 1 {'bm3d_psd': 29.96}
+/home/claude/p3/oct3/metrics.py:11: RuntimeWarning: divide by zero encountered in scalar divide
+  return float(10 * np.log10(data_range ** 2 / mse))
+subject06/loc14 2 {'bm3d_psd': 31.16}
+subject06/loc14 3 {'bm3d_psd': 31.28}
+subject06/loc14 4 {'bm3d_psd': 31.98}
+subject06/loc14 5 {'bm3d_psd': 31.26}
+subject06/loc14 6 {'bm3d_psd': 30.51}
+subject06/loc14 7 {'bm3d_psd': 30.57}
+subject06/loc14 8 {'bm3d_psd': 31.07}
+subject06/loc15 0 {'bm3d_psd': 29.68}
+subject06/loc15 1 {'bm3d_psd': 30.41}
+subject06/loc15 2 {'bm3d_psd': 28.37}
+subject06/loc15 3 {'bm3d_psd': 31.12}
+subject06/loc15 4 {'bm3d_psd': 30.79}
+subject06/loc15 5 {'bm3d_psd': 28.45}
+subject06/loc15 6 {'bm3d_psd': 30.35}
+subject06/loc15 7 {'bm3d_psd': 30.78}
+subject06/loc15 8 {'bm3d_psd': 30.87}
+subject06/loc16 0 {'bm3d_psd': 30.14}
+subject06/loc16 1 {'bm3d_psd': 30.25}
+subject06/loc16 2 {'bm3d_psd': 30.34}
+subject06/loc16 3 {'bm3d_psd': 29.67}
+subject06/loc16 4 {'bm3d_psd': 27.46}
+subject06/loc16 5 {'bm3d_psd': 27.27}
+subject06/loc16 6 {'bm3d_psd': 29.03}
+subject06/loc16 7 {'bm3d_psd': 29.07}
+subject06/loc16 8 {'bm3d_psd': 28.05}
+subject06/loc17 0 {'bm3d_psd': 27.97}
+subject06/loc17 1 {'bm3d_psd': 27.11}
+subject06/loc17 2 {'bm3d_psd': 28.13}
+subject06/loc17 3 {'bm3d_psd': 21.98}
+subject06/loc17 4 {'bm3d_psd': 28.32}
+subject06/loc17 5 {'bm3d_psd': 28.59}
+subject06/loc17 6 {'bm3d_psd': 28.07}
+subject06/loc17 7 {'bm3d_psd': 27.08}
+subject06/loc17 8 {'bm3d_psd': 27.64}
+{
+ "bm3d": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.41364855238878,
+   1.8817618239899063
+  ],
+  "ssim": [
+   0.7453409112521345,
+   0.07028931310604554
+  ],
+  "cnr": [
+   8.794272788988998,
+   2.9674590491163877
+  ],
+  "psnr_db_over_locations": [
+   30.413648552388775,
+   1.5531381068173844
+  ],
+  "seconds_per_bscan": [
+   9.145068220751623,
+   0.1793308886554655
+  ]
+ },
+ "bm3d_psd": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.127677971036285,
+   2.136908264271888
+  ],
+  "ssim": [
+   0.722447172714533,
+   0.09716020650287112
+  ],
+  "cnr": [
+   8.714608675514171,
+   2.916805728718289
+  ],
+  "psnr_db_over_locations": [
+   30.127677971036285,
+   1.714675058326507
+  ],
+  "seconds_per_bscan": [
+   12.182479951999998,
+   0.9106589763956486
+  ]
+ },
+ "input": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   25.521184249389083,
+   1.783841372157608
+  ],
+  "ssim": [
+   0.43787951654251717,
+   0.07882464689858623
+  ],
+  "cnr": [
+   6.7103894707424185,
+   1.5481536718964897
+  ],
+  "psnr_db_over_locations": [
+   25.521184249389083,
+   1.4622186879472998
+  ],
+  "seconds_per_bscan": [
+   1.324130735631912e-06,
+   1.703204797373222e-06
+  ]
+ },
+ "n2n": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.558013110988576,
+   1.727345913173468
+  ],
+  "ssim": [
+   0.7560750138049152,
+   0.0565415799432097
+  ],
+  "cnr": [
+   8.715191509209427,
+   2.9659657125202044
+  ],
+  "psnr_db_over_locations": [
+   30.55801311098857,
+   1.373412377629924
+  ],
+  "seconds_per_bscan": [
+   0.5891851691045984,
+   0.04354646316342039
+  ]
+ },
+ "nlm": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.097147604144567,
+   1.9268123992441215
+  ],
+  "ssim": [
+   0.7276389720634073,
+   0.08048640895113039
+  ],
+  "cnr": [
+   8.823338636385849,
+   3.031505560998527
+  ],
+  "psnr_db_over_locations": [
+   30.097147604144563,
+   1.5597454048177264
+  ],
+  "seconds_per_bscan": [
+   0.25553276242484113,
+   0.015981222322289716
+  ]
+ },
+ "reference_cnr": [
+  8.396134392108793,
+  2.426952701114447
+ ]
+}
+subject06/loc01 0 {'bm3d_psd': 27.64}
+subject06/loc01 1 {'bm3d_psd': 27.64}
+subject06/loc01 2 {'bm3d_psd': 27.64}
+subject06/loc01 3 {'bm3d_psd': 27.64}
+subject06/loc01 4 {'bm3d_psd': 27.64}
+subject06/loc01 5 {'bm3d_psd': 27.64}
+subject06/loc01 6 {'bm3d_psd': 27.64}
+subject06/loc01 7 {'bm3d_psd': 27.64}
+subject06/loc01 8 {'bm3d_psd': 27.64}
+subject06/loc02 0 {'bm3d_psd': 27.64}
+subject06/loc02 1 {'bm3d_psd': 27.64}
+subject06/loc02 2 {'bm3d_psd': 27.64}
+subject06/loc02 3 {'bm3d_psd': 27.64}
+subject06/loc02 4 {'bm3d_psd': 27.64}
+subject06/loc02 5 {'bm3d_psd': 27.64}
+subject06/loc02 6 {'bm3d_psd': 27.64}
+subject06/loc02 7 {'bm3d_psd': 27.64}
+subject06/loc02 8 {'bm3d_psd': 27.64}
+subject06/loc03 0 {'bm3d_psd': 27.64}
+subject06/loc03 1 {'bm3d_psd': 27.64}
+subject06/loc03 2 {'bm3d_psd': 27.64}
+subject06/loc03 3 {'bm3d_psd': 27.64}
+subject06/loc03 4 {'bm3d_psd': 27.64}
+subject06/loc03 5 {'bm3d_psd': 27.64}
+subject06/loc03 6 {'bm3d_psd': 27.64}
+subject06/loc03 7 {'bm3d_psd': 27.64}
+subject06/loc03 8 {'bm3d_psd': 27.64}
+subject06/loc04 0 {'bm3d_psd': 27.64}
+subject06/loc04 1 {'bm3d_psd': 27.64}
+subject06/loc04 2 {'bm3d_psd': 27.64}
+subject06/loc04 3 {'bm3d_psd': 27.64}
+subject06/loc04 4 {'bm3d_psd': 27.64}
+subject06/loc04 5 {'bm3d_psd': 27.64}
+subject06/loc04 6 {'bm3d_psd': 27.64}
+subject06/loc04 7 {'bm3d_psd': 27.64}
+subject06/loc04 8 {'bm3d_psd': 27.64}
+subject06/loc05 0 {'bm3d_psd': 27.64}
+subject06/loc05 1 {'bm3d_psd': 27.64}
+subject06/loc05 2 {'bm3d_psd': 27.64}
+subject06/loc05 3 {'bm3d_psd': 27.64}
+subject06/loc05 4 {'bm3d_psd': 27.64}
+subject06/loc05 5 {'bm3d_psd': 27.64}
+subject06/loc05 6 {'bm3d_psd': 27.64}
+subject06/loc05 7 {'bm3d_psd': 27.64}
+subject06/loc05 8 {'bm3d_psd': 27.64}
+subject06/loc06 0 {'bm3d_psd': 27.64}
+subject06/loc06 1 {'bm3d_psd': 27.64}
+subject06/loc06 2 {'bm3d_psd': 27.64}
+subject06/loc06 3 {'bm3d_psd': 27.64}
+subject06/loc06 4 {'bm3d_psd': 27.64}
+subject06/loc06 5 {'bm3d_psd': 27.64}
+subject06/loc06 6 {'bm3d_psd': 27.64}
+subject06/loc06 7 {'bm3d_psd': 27.64}
+subject06/loc06 8 {'bm3d_psd': 27.64}
+subject06/loc07 0 {'bm3d_psd': 27.64}
+subject06/loc07 1 {'bm3d_psd': 27.64}
+subject06/loc07 2 {'bm3d_psd': 27.64}
+subject06/loc07 3 {'bm3d_psd': 27.64}
+subject06/loc07 4 {'bm3d_psd': 27.64}
+subject06/loc07 5 {'bm3d_psd': 27.64}
+subject06/loc07 6 {'bm3d_psd': 27.64}
+subject06/loc07 7 {'bm3d_psd': 27.64}
+subject06/loc07 8 {'bm3d_psd': 27.64}
+subject06/loc08 0 {'bm3d_psd': 27.64}
+subject06/loc08 1 {'bm3d_psd': 27.64}
+subject06/loc08 2 {'bm3d_psd': 27.64}
+subject06/loc08 3 {'bm3d_psd': 27.64}
+subject06/loc08 4 {'bm3d_psd': 27.64}
+subject06/loc08 5 {'bm3d_psd': 27.64}
+subject06/loc08 6 {'bm3d_psd': 27.64}
+subject06/loc08 7 {'bm3d_psd': 27.64}
+subject06/loc08 8 {'bm3d_psd': 27.64}
+subject06/loc09 0 {'bm3d_psd': 27.64}
+subject06/loc09 1 {'bm3d_psd': 27.64}
+subject06/loc09 2 {'bm3d_psd': 27.64}
+subject06/loc09 3 {'bm3d_psd': 27.64}
+subject06/loc09 4 {'bm3d_psd': 27.64}
+subject06/loc09 5 {'bm3d_psd': 27.64}
+subject06/loc09 6 {'bm3d_psd': 27.64}
+subject06/loc09 7 {'bm3d_psd': 27.64}
+subject06/loc09 8 {'bm3d_psd': 27.64}
+subject06/loc10 0 {'bm3d_psd': 27.64}
+subject06/loc10 1 {'bm3d_psd': 27.64}
+subject06/loc10 2 {'bm3d_psd': 27.64}
+subject06/loc10 3 {'bm3d_psd': 27.64}
+subject06/loc10 4 {'bm3d_psd': 27.64}
+subject06/loc10 5 {'bm3d_psd': 27.64}
+subject06/loc10 6 {'bm3d_psd': 27.64}
+subject06/loc10 7 {'bm3d_psd': 27.64}
+subject06/loc10 8 {'bm3d_psd': 27.64}
+subject06/loc11 0 {'bm3d_psd': 27.64}
+subject06/loc11 1 {'bm3d_psd': 27.64}
+subject06/loc11 2 {'bm3d_psd': 27.64}
+subject06/loc11 3 {'bm3d_psd': 27.64}
+subject06/loc11 4 {'bm3d_psd': 27.64}
+subject06/loc11 5 {'bm3d_psd': 27.64}
+subject06/loc11 6 {'bm3d_psd': 27.64}
+subject06/loc11 7 {'bm3d_psd': 27.64}
+subject06/loc11 8 {'bm3d_psd': 27.64}
+subject06/loc12 0 {'bm3d_psd': 27.64}
+subject06/loc12 1 {'bm3d_psd': 27.64}
+subject06/loc12 2 {'bm3d_psd': 27.64}
+subject06/loc12 3 {'bm3d_psd': 27.64}
+subject06/loc12 4 {'bm3d_psd': 27.64}
+subject06/loc12 5 {'bm3d_psd': 27.64}
+subject06/loc12 6 {'bm3d_psd': 27.64}
+subject06/loc12 7 {'bm3d_psd': 27.64}
+subject06/loc12 8 {'bm3d_psd': 27.64}
+subject06/loc13 0 {'bm3d_psd': 27.64}
+subject06/loc13 1 {'bm3d_psd': 27.64}
+subject06/loc13 2 {'bm3d_psd': 27.64}
+subject06/loc13 3 {'bm3d_psd': 27.64}
+subject06/loc13 4 {'bm3d_psd': 27.64}
+subject06/loc13 5 {'bm3d_psd': 27.64}
+subject06/loc13 6 {'bm3d_psd': 27.64}
+subject06/loc13 7 {'bm3d_psd': 27.64}
+subject06/loc13 8 {'bm3d_psd': 27.64}
+subject06/loc14 0 {'bm3d_psd': 27.64}
+subject06/loc14 1 {'bm3d_psd': 27.64}
+subject06/loc14 2 {'bm3d_psd': 27.64}
+subject06/loc14 3 {'bm3d_psd': 27.64}
+subject06/loc14 4 {'bm3d_psd': 27.64}
+subject06/loc14 5 {'bm3d_psd': 27.64}
+subject06/loc14 6 {'bm3d_psd': 27.64}
+subject06/loc14 7 {'bm3d_psd': 27.64}
+subject06/loc14 8 {'bm3d_psd': 27.64}
+subject06/loc15 0 {'bm3d_psd': 27.64}
+subject06/loc15 1 {'bm3d_psd': 27.64}
+subject06/loc15 2 {'bm3d_psd': 27.64}
+subject06/loc15 3 {'bm3d_psd': 27.64}
+subject06/loc15 4 {'bm3d_psd': 27.64}
+subject06/loc15 5 {'bm3d_psd': 27.64}
+subject06/loc15 6 {'bm3d_psd': 27.64}
+subject06/loc15 7 {'bm3d_psd': 27.64}
+subject06/loc15 8 {'bm3d_psd': 27.64}
+subject06/loc16 0 {'bm3d_psd': 27.64}
+subject06/loc16 1 {'bm3d_psd': 27.64}
+subject06/loc16 2 {'bm3d_psd': 27.64}
+subject06/loc16 3 {'bm3d_psd': 27.64}
+subject06/loc16 4 {'bm3d_psd': 27.64}
+subject06/loc16 5 {'bm3d_psd': 27.64}
+subject06/loc16 6 {'bm3d_psd': 27.64}
+subject06/loc16 7 {'bm3d_psd': 27.64}
+subject06/loc16 8 {'bm3d_psd': 27.64}
+subject06/loc17 0 {'bm3d_psd': 27.64}
+subject06/loc17 1 {'bm3d_psd': 27.64}
+subject06/loc17 2 {'bm3d_psd': 27.64}
+subject06/loc17 3 {'bm3d_psd': 27.64}
+subject06/loc17 4 {'bm3d_psd': 27.64}
+subject06/loc17 5 {'bm3d_psd': 27.64}
+subject06/loc17 6 {'bm3d_psd': 27.64}
+subject06/loc17 7 {'bm3d_psd': 27.64}
+subject06/loc17 8 {'bm3d_psd': 27.64}
+{
+ "bm3d": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.41364855238878,
+   1.8817618239899063
+  ],
+  "ssim": [
+   0.7453409112521345,
+   0.07028931310604554
+  ],
+  "cnr": [
+   8.794272788988998,
+   2.9674590491163877
+  ],
+  "psnr_db_over_locations": [
+   30.413648552388775,
+   1.5531381068173844
+  ],
+  "seconds_per_bscan": [
+   9.145068220751623,
+   0.1793308886554655
+  ]
+ },
+ "bm3d_psd": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.127677971036285,
+   2.136908264271888
+  ],
+  "ssim": [
+   0.722447172714533,
+   0.09716020650287112
+  ],
+  "cnr": [
+   8.714608675514171,
+   2.916805728718289
+  ],
+  "psnr_db_over_locations": [
+   30.127677971036285,
+   1.714675058326507
+  ],
+  "seconds_per_bscan": [
+   12.182479951999998,
+   0.9106589763956486
+  ]
+ },
+ "input": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   25.521184249389083,
+   1.783841372157608
+  ],
+  "ssim": [
+   0.43787951654251717,
+   0.07882464689858623
+  ],
+  "cnr": [
+   6.7103894707424185,
+   1.5481536718964897
+  ],
+  "psnr_db_over_locations": [
+   25.521184249389083,
+   1.4622186879472998
+  ],
+  "seconds_per_bscan": [
+   1.324130735631912e-06,
+   1.703204797373222e-06
+  ]
+ },
+ "n2n": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.558013110988576,
+   1.727345913173468
+  ],
+  "ssim": [
+   0.7560750138049152,
+   0.0565415799432097
+  ],
+  "cnr": [
+   8.715191509209427,
+   2.9659657125202044
+  ],
+  "psnr_db_over_locations": [
+   30.55801311098857,
+   1.373412377629924
+  ],
+  "seconds_per_bscan": [
+   0.5891851691045984,
+   0.04354646316342039
+  ]
+ },
+ "nlm": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.097147604144567,
+   1.9268123992441215
+  ],
+  "ssim": [
+   0.7276389720634073,
+   0.08048640895113039
+  ],
+  "cnr": [
+   8.823338636385849,
+   3.031505560998527
+  ],
+  "psnr_db_over_locations": [
+   30.097147604144563,
+   1.5597454048177264
+  ],
+  "seconds_per_bscan": [
+   0.25553276242484113,
+   0.015981222322289716
+  ]
+ },
+ "reference_cnr": [
+  8.396134392108793,
+  2.426952701114447
+ ]
+}
+subject06/loc01 0 {'bm3d_psd': 27.64}
+subject06/loc01 1 {'bm3d_psd': 27.64}
+subject06/loc01 2 {'bm3d_psd': 27.64}
+subject06/loc01 3 {'bm3d_psd': 27.64}
+subject06/loc01 4 {'bm3d_psd': 27.64}
+subject06/loc01 5 {'bm3d_psd': 27.64}
+subject06/loc01 6 {'bm3d_psd': 27.64}
+subject06/loc01 7 {'bm3d_psd': 27.64}
+subject06/loc01 8 {'bm3d_psd': 27.64}
+subject06/loc02 0 {'bm3d_psd': 27.64}
+subject06/loc02 1 {'bm3d_psd': 27.64}
+subject06/loc02 2 {'bm3d_psd': 27.64}
+subject06/loc02 3 {'bm3d_psd': 27.64}
+subject06/loc02 4 {'bm3d_psd': 27.64}
+subject06/loc02 5 {'bm3d_psd': 27.64}
+subject06/loc02 6 {'bm3d_psd': 27.64}
+subject06/loc02 7 {'bm3d_psd': 27.64}
+subject06/loc02 8 {'bm3d_psd': 27.64}
+subject06/loc03 0 {'bm3d_psd': 27.64}
+subject06/loc03 1 {'bm3d_psd': 27.64}
+subject06/loc03 2 {'bm3d_psd': 27.64}
+subject06/loc03 3 {'bm3d_psd': 27.64}
+subject06/loc03 4 {'bm3d_psd': 27.64}
+subject06/loc03 5 {'bm3d_psd': 27.64}
+subject06/loc03 6 {'bm3d_psd': 27.64}
+subject06/loc03 7 {'bm3d_psd': 27.64}
+subject06/loc03 8 {'bm3d_psd': 27.64}
+subject06/loc04 0 {'bm3d_psd': 27.64}
+subject06/loc04 1 {'bm3d_psd': 27.64}
+subject06/loc04 2 {'bm3d_psd': 27.64}
+subject06/loc04 3 {'bm3d_psd': 27.64}
+subject06/loc04 4 {'bm3d_psd': 27.64}
+subject06/loc04 5 {'bm3d_psd': 27.64}
+subject06/loc04 6 {'bm3d_psd': 27.64}
+subject06/loc04 7 {'bm3d_psd': 27.64}
+subject06/loc04 8 {'bm3d_psd': 27.64}
+subject06/loc05 0 {'bm3d_psd': 27.64}
+subject06/loc05 1 {'bm3d_psd': 27.64}
+subject06/loc05 2 {'bm3d_psd': 27.64}
+subject06/loc05 3 {'bm3d_psd': 27.64}
+subject06/loc05 4 {'bm3d_psd': 27.64}
+subject06/loc05 5 {'bm3d_psd': 27.64}
+subject06/loc05 6 {'bm3d_psd': 27.64}
+subject06/loc05 7 {'bm3d_psd': 27.64}
+subject06/loc05 8 {'bm3d_psd': 27.64}
+subject06/loc06 0 {'bm3d_psd': 27.64}
+subject06/loc06 1 {'bm3d_psd': 27.64}
+subject06/loc06 2 {'bm3d_psd': 27.64}
+subject06/loc06 3 {'bm3d_psd': 27.64}
+subject06/loc06 4 {'bm3d_psd': 27.64}
+subject06/loc06 5 {'bm3d_psd': 27.64}
+subject06/loc06 6 {'bm3d_psd': 27.64}
+subject06/loc06 7 {'bm3d_psd': 27.64}
+subject06/loc06 8 {'bm3d_psd': 27.64}
+subject06/loc07 0 {'bm3d_psd': 27.64}
+subject06/loc07 1 {'bm3d_psd': 27.64}
+subject06/loc07 2 {'bm3d_psd': 27.64}
+subject06/loc07 3 {'bm3d_psd': 27.64}
+subject06/loc07 4 {'bm3d_psd': 27.64}
+subject06/loc07 5 {'bm3d_psd': 27.64}
+subject06/loc07 6 {'bm3d_psd': 27.64}
+subject06/loc07 7 {'bm3d_psd': 27.64}
+subject06/loc07 8 {'bm3d_psd': 27.64}
+subject06/loc08 0 {'bm3d_psd': 27.64}
+subject06/loc08 1 {'bm3d_psd': 27.64}
+subject06/loc08 2 {'bm3d_psd': 27.64}
+subject06/loc08 3 {'bm3d_psd': 27.64}
+subject06/loc08 4 {'bm3d_psd': 27.64}
+subject06/loc08 5 {'bm3d_psd': 27.64}
+subject06/loc08 6 {'bm3d_psd': 27.64}
+subject06/loc08 7 {'bm3d_psd': 27.64}
+subject06/loc08 8 {'bm3d_psd': 27.64}
+subject06/loc09 0 {'bm3d_psd': 27.64}
+subject06/loc09 1 {'bm3d_psd': 27.64}
+subject06/loc09 2 {'bm3d_psd': 27.64}
+subject06/loc09 3 {'bm3d_psd': 27.64}
+subject06/loc09 4 {'bm3d_psd': 27.64}
+subject06/loc09 5 {'bm3d_psd': 27.64}
+subject06/loc09 6 {'bm3d_psd': 27.64}
+subject06/loc09 7 {'bm3d_psd': 27.64}
+subject06/loc09 8 {'bm3d_psd': 27.64}
+subject06/loc10 0 {'bm3d_psd': 27.64}
+subject06/loc10 1 {'bm3d_psd': 27.64}
+subject06/loc10 2 {'bm3d_psd': 27.64}
+subject06/loc10 3 {'bm3d_psd': 27.64}
+subject06/loc10 4 {'bm3d_psd': 27.64}
+subject06/loc10 5 {'bm3d_psd': 27.64}
+subject06/loc10 6 {'bm3d_psd': 27.64}
+subject06/loc10 7 {'bm3d_psd': 27.64}
+subject06/loc10 8 {'bm3d_psd': 27.64}
+subject06/loc11 0 {'bm3d_psd': 27.64}
+subject06/loc11 1 {'bm3d_psd': 27.64}
+subject06/loc11 2 {'bm3d_psd': 27.64}
+subject06/loc11 3 {'bm3d_psd': 27.64}
+subject06/loc11 4 {'bm3d_psd': 27.64}
+subject06/loc11 5 {'bm3d_psd': 27.64}
+subject06/loc11 6 {'bm3d_psd': 27.64}
+subject06/loc11 7 {'bm3d_psd': 27.64}
+subject06/loc11 8 {'bm3d_psd': 27.64}
+subject06/loc12 0 {'bm3d_psd': 27.64}
+subject06/loc12 1 {'bm3d_psd': 27.64}
+subject06/loc12 2 {'bm3d_psd': 27.64}
+subject06/loc12 3 {'bm3d_psd': 27.64}
+subject06/loc12 4 {'bm3d_psd': 27.64}
+subject06/loc12 5 {'bm3d_psd': 27.64}
+subject06/loc12 6 {'bm3d_psd': 27.64}
+subject06/loc12 7 {'bm3d_psd': 27.64}
+subject06/loc12 8 {'bm3d_psd': 27.64}
+subject06/loc13 0 {'bm3d_psd': 27.64}
+subject06/loc13 1 {'bm3d_psd': 27.64}
+subject06/loc13 2 {'bm3d_psd': 27.64}
+subject06/loc13 3 {'bm3d_psd': 27.64}
+subject06/loc13 4 {'bm3d_psd': 27.64}
+subject06/loc13 5 {'bm3d_psd': 27.64}
+subject06/loc13 6 {'bm3d_psd': 27.64}
+subject06/loc13 7 {'bm3d_psd': 27.64}
+subject06/loc13 8 {'bm3d_psd': 27.64}
+subject06/loc14 0 {'bm3d_psd': 27.64}
+subject06/loc14 1 {'bm3d_psd': 27.64}
+subject06/loc14 2 {'bm3d_psd': 27.64}
+subject06/loc14 3 {'bm3d_psd': 27.64}
+subject06/loc14 4 {'bm3d_psd': 27.64}
+subject06/loc14 5 {'bm3d_psd': 27.64}
+subject06/loc14 6 {'bm3d_psd': 27.64}
+subject06/loc14 7 {'bm3d_psd': 27.64}
+subject06/loc14 8 {'bm3d_psd': 27.64}
+subject06/loc15 0 {'bm3d_psd': 27.64}
+subject06/loc15 1 {'bm3d_psd': 27.64}
+subject06/loc15 2 {'bm3d_psd': 27.64}
+subject06/loc15 3 {'bm3d_psd': 27.64}
+subject06/loc15 4 {'bm3d_psd': 27.64}
+subject06/loc15 5 {'bm3d_psd': 27.64}
+subject06/loc15 6 {'bm3d_psd': 27.64}
+subject06/loc15 7 {'bm3d_psd': 27.64}
+subject06/loc15 8 {'bm3d_psd': 27.64}
+subject06/loc16 0 {'bm3d_psd': 27.64}
+subject06/loc16 1 {'bm3d_psd': 27.64}
+subject06/loc16 2 {'bm3d_psd': 27.64}
+subject06/loc16 3 {'bm3d_psd': 27.64}
+subject06/loc16 4 {'bm3d_psd': 27.64}
+subject06/loc16 5 {'bm3d_psd': 27.64}
+subject06/loc16 6 {'bm3d_psd': 27.64}
+subject06/loc16 7 {'bm3d_psd': 27.64}
+subject06/loc16 8 {'bm3d_psd': 27.64}
+subject06/loc17 0 {'bm3d_psd': 27.64}
+subject06/loc17 1 {'bm3d_psd': 27.64}
+subject06/loc17 2 {'bm3d_psd': 27.64}
+subject06/loc17 3 {'bm3d_psd': 27.64}
+subject06/loc17 4 {'bm3d_psd': 27.64}
+subject06/loc17 5 {'bm3d_psd': 27.64}
+subject06/loc17 6 {'bm3d_psd': 27.64}
+subject06/loc17 7 {'bm3d_psd': 27.64}
+subject06/loc17 8 {'bm3d_psd': 27.64}
+{
+ "bm3d": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.41364855238878,
+   1.8817618239899063
+  ],
+  "ssim": [
+   0.7453409112521345,
+   0.07028931310604554
+  ],
+  "cnr": [
+   8.794272788988998,
+   2.9674590491163877
+  ],
+  "psnr_db_over_locations": [
+   30.413648552388775,
+   1.5531381068173844
+  ],
+  "seconds_per_bscan": [
+   9.145068220751623,
+   0.1793308886554655
+  ]
+ },
+ "bm3d_psd": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.127677971036285,
+   2.136908264271888
+  ],
+  "ssim": [
+   0.722447172714533,
+   0.09716020650287112
+  ],
+  "cnr": [
+   8.714608675514171,
+   2.916805728718289
+  ],
+  "psnr_db_over_locations": [
+   30.127677971036285,
+   1.714675058326507
+  ],
+  "seconds_per_bscan": [
+   12.182479951999998,
+   0.9106589763956486
+  ]
+ },
+ "input": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   25.521184249389083,
+   1.783841372157608
+  ],
+  "ssim": [
+   0.43787951654251717,
+   0.07882464689858623
+  ],
+  "cnr": [
+   6.7103894707424185,
+   1.5481536718964897
+  ],
+  "psnr_db_over_locations": [
+   25.521184249389083,
+   1.4622186879472998
+  ],
+  "seconds_per_bscan": [
+   1.324130735631912e-06,
+   1.703204797373222e-06
+  ]
+ },
+ "n2n": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.558013110988576,
+   1.727345913173468
+  ],
+  "ssim": [
+   0.7560750138049152,
+   0.0565415799432097
+  ],
+  "cnr": [
+   8.715191509209427,
+   2.9659657125202044
+  ],
+  "psnr_db_over_locations": [
+   30.55801311098857,
+   1.373412377629924
+  ],
+  "seconds_per_bscan": [
+   0.5891851691045984,
+   0.04354646316342039
+  ]
+ },
+ "nlm": {
+  "n_pairs": 153,
+  "n_locations": 17,
+  "psnr_db": [
+   30.097147604144567,
+   1.9268123992441215
+  ],
+  "ssim": [
+   0.7276389720634073,
+   0.08048640895113039
+  ],
+  "cnr": [
+   8.823338636385849,
+   3.031505560998527
+  ],
+  "psnr_db_over_locations": [
+   30.097147604144563,
+   1.5597454048177264
+  ],
+  "seconds_per_bscan": [
+   0.25553276242484113,
+   0.015981222322289716
+  ]
+ },
+ "reference_cnr": [
+  8.396134392108793,
+  2.426952701114447
+ ]
+}

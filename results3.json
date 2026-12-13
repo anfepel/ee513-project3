@@ -1,0 +1,601 @@
+{
+ "data": {
+  "dataset": "Sarrocco et al. 2026, Zenodo 22914426 (CC BY 4.0): Spectralis ART10, 6 healthy subjects, 132 locations",
+  "split": {
+   "train": 99,
+   "val": 16,
+   "test": 17
+  },
+  "frames_used_per_location": 9,
+  "frame_001_lateral_shift_px": {
+   "mean": 2.547727272727273,
+   "max": 20.825
+  },
+  "frames_002_010_lateral_shift_px": {
+   "mean": 0.08531144781144782,
+   "max": 0.575
+  },
+  "after_registration_abs_shift_px_p95": [
+   0.3,
+   0.25
+  ],
+  "missing_fraction_mean": 0.024592685464800434
+ },
+ "baselines": {
+  "nlm": {
+   "best": 0.06,
+   "val_psnr_db": {
+    "0.03": 29.137,
+    "0.045": 29.496,
+    "0.06": 29.549,
+    "0.075": 29.468,
+    "0.09": 29.335,
+    "0.12": 29.034,
+    "0.15": 28.76
+   },
+   "n_val_pairs": 16,
+   "note": "input frame 0 of each validation location against the mean of the other 8"
+  },
+  "bm3d": {
+   "best": 0.12,
+   "val_psnr_db": {
+    "0.03": 28.718,
+    "0.045": 29.164,
+    "0.06": 29.434,
+    "0.075": 29.584,
+    "0.09": 29.662761360766595,
+    "0.12": 29.698570982746016,
+    "0.15": 29.64633596764228,
+    "0.2": 29.48813926652654
+   },
+   "n_val_pairs": 16,
+   "note": "input frame 0 of each validation location against the mean of the other 8"
+  },
+  "bm3d_psd": {
+   "best": 1.0,
+   "val_psnr_db": {
+    "0.1": 28.604188970487193,
+    "0.25": 29.14636663870144,
+    "0.5": 29.369463204286973,
+    "1.0": 29.385908002407483,
+    "2.0": 29.17173161925089
+   },
+   "n_val_pairs": 16,
+   "note": "input frame 0 of each validation location against the mean of the other 8"
+  },
+  "input_val_psnr_db": 27.492565867138815
+ },
+ "noise_between_repeats": {
+  "split": "train",
+  "sigma": 0.051963320061534146,
+  "correlation_at_lag_1": {
+   "axial (down)": 0.6737758202360916,
+   "lateral (across)": 0.4595468816148497
+  },
+  "correlation_at_lag_2": {
+   "axial (down)": 0.31270527428895395,
+   "lateral (across)": 0.11890360486557522
+  },
+  "white_fraction": 0.2071136056358845,
+  "sigma_by_brightness": [
+   {
+    "brightness": [
+     0,
+     0.02
+    ],
+    "n_pixels": 557162,
+    "sigma": 0.032192616142208245
+   },
+   {
+    "brightness": [
+     0.02,
+     0.05
+    ],
+    "n_pixels": 2681338,
+    "sigma": 0.04041162704379008
+   },
+   {
+    "brightness": [
+     0.05,
+     0.1
+    ],
+    "n_pixels": 2988325,
+    "sigma": 0.055670343375682295
+   },
+   {
+    "brightness": [
+     0.1,
+     0.2
+    ],
+    "n_pixels": 2317973,
+    "sigma": 0.06798777841973849
+   },
+   {
+    "brightness": [
+     0.2,
+     0.3
+    ],
+    "n_pixels": 711050,
+    "sigma": 0.057333291363164895
+   },
+   {
+    "brightness": [
+     0.3,
+     0.4
+    ],
+    "n_pixels": 640763,
+    "sigma": 0.04768285816401347
+   },
+   {
+    "brightness": [
+     0.4,
+     0.5
+    ],
+    "n_pixels": 595261,
+    "sigma": 0.045142025504913294
+   },
+   {
+    "brightness": [
+     0.5,
+     0.6
+    ],
+    "n_pixels": 530890,
+    "sigma": 0.04412444752684633
+   },
+   {
+    "brightness": [
+     0.6,
+     0.8
+    ],
+    "n_pixels": 575260,
+    "sigma": 0.04582681174729237
+   },
+   {
+    "brightness": [
+     0.8,
+     1.0
+    ],
+    "n_pixels": 180766,
+    "sigma": 0.04535066295303756
+   }
+  ]
+ },
+ "network": {
+  "parameters": 1796001,
+  "steps": 8000,
+  "best_val_psnr_db": 29.788566912794018,
+  "device": "mps",
+  "args": {
+   "steps": 8000,
+   "batch": 16,
+   "crop": 128,
+   "lr": 0.001,
+   "ch": 32,
+   "val_every": 250,
+   "name": "n2n",
+   "fresh": true,
+   "max_minutes": null
+  }
+ },
+ "test": {
+  "bm3d": {
+   "n_pairs": 153,
+   "n_locations": 17,
+   "psnr_db": [
+    30.41364855238878,
+    1.8817618239899063
+   ],
+   "ssim": [
+    0.7453409112521345,
+    0.07028931310604554
+   ],
+   "cnr": [
+    8.794272788988998,
+    2.9674590491163877
+   ],
+   "psnr_db_over_locations": [
+    30.413648552388775,
+    1.5531381068173844
+   ],
+   "seconds_per_bscan": [
+    9.145068220751623,
+    0.1793308886554655
+   ]
+  },
+  "bm3d_psd": {
+   "n_pairs": 153,
+   "n_locations": 17,
+   "psnr_db": [
+    30.127677971036285,
+    2.136908264271888
+   ],
+   "ssim": [
+    0.722447172714533,
+    0.09716020650287112
+   ],
+   "cnr": [
+    8.714608675514171,
+    2.916805728718289
+   ],
+   "psnr_db_over_locations": [
+    30.127677971036285,
+    1.714675058326507
+   ],
+   "seconds_per_bscan": [
+    12.182479951999998,
+    0.9106589763956486
+   ]
+  },
+  "input": {
+   "n_pairs": 153,
+   "n_locations": 17,
+   "psnr_db": [
+    25.521184249389083,
+    1.783841372157608
+   ],
+   "ssim": [
+    0.43787951654251717,
+    0.07882464689858623
+   ],
+   "cnr": [
+    6.7103894707424185,
+    1.5481536718964897
+   ],
+   "psnr_db_over_locations": [
+    25.521184249389083,
+    1.4622186879472998
+   ],
+   "seconds_per_bscan": [
+    1.324130735631912e-06,
+    1.703204797373222e-06
+   ]
+  },
+  "n2n": {
+   "n_pairs": 153,
+   "n_locations": 17,
+   "psnr_db": [
+    30.860592514000423,
+    1.7240343002159433
+   ],
+   "ssim": [
+    0.7659781330871909,
+    0.05413179070319149
+   ],
+   "cnr": [
+    8.778169497944951,
+    3.0402612613772306
+   ],
+   "psnr_db_over_locations": [
+    30.860592514000427,
+    1.4021960795015331
+   ],
+   "seconds_per_bscan": [
+    0.21159338586609142,
+    0.0726973419043408
+   ]
+  },
+  "nlm": {
+   "n_pairs": 153,
+   "n_locations": 17,
+   "psnr_db": [
+    30.097147604144567,
+    1.9268123992441215
+   ],
+   "ssim": [
+    0.7276389720634073,
+    0.08048640895113039
+   ],
+   "cnr": [
+    8.823338636385849,
+    3.031505560998527
+   ],
+   "psnr_db_over_locations": [
+    30.097147604144563,
+    1.5597454048177264
+   ],
+   "seconds_per_bscan": [
+    0.25553276242484113,
+    0.015981222322289716
+   ]
+  },
+  "reference_cnr": [
+   8.396134392108793,
+   2.426952701114447
+  ]
+ },
+ "test_paired_psnr": {
+  "n2n - bm3d": {
+   "mean": 0.4469439616116433,
+   "se_over_locations": 0.06742468278994777,
+   "pairs_a_better": 144,
+   "n_pairs": 153,
+   "locations_a_better": 17,
+   "n_locations": 17
+  },
+  "n2n - nlm": {
+   "mean": 0.7634449098558623,
+   "se_over_locations": 0.08331250294012994,
+   "pairs_a_better": 152,
+   "n_pairs": 153,
+   "locations_a_better": 17,
+   "n_locations": 17
+  },
+  "bm3d - nlm": {
+   "mean": 0.31650094824421904,
+   "se_over_locations": 0.01979133589603613,
+   "pairs_a_better": 153,
+   "n_pairs": 153,
+   "locations_a_better": 17,
+   "n_locations": 17
+  },
+  "n2n - input": {
+   "mean": 5.33940826461134,
+   "se_over_locations": 0.1796281035777882,
+   "pairs_a_better": 153,
+   "n_pairs": 153,
+   "locations_a_better": 17,
+   "n_locations": 17
+  },
+  "bm3d_psd - bm3d": {
+   "mean": -0.2859705813524988,
+   "se_over_locations": 0.06122517237519203,
+   "pairs_a_better": 19,
+   "n_pairs": 153,
+   "locations_a_better": 0,
+   "n_locations": 17
+  },
+  "n2n - bm3d_psd": {
+   "mean": 0.7329145429641422,
+   "se_over_locations": 0.12696315847221246,
+   "pairs_a_better": 150,
+   "n_pairs": 153,
+   "locations_a_better": 17,
+   "n_locations": 17
+  }
+ },
+ "test_paired_ssim": {
+  "n2n - bm3d": {
+   "mean": 0.020637221835056237,
+   "se_over_locations": 0.0034167502602824532,
+   "pairs_a_better": 153,
+   "n_pairs": 153,
+   "locations_a_better": 17,
+   "n_locations": 17
+  },
+  "n2n - nlm": {
+   "mean": 0.03833916102378348,
+   "se_over_locations": 0.005129392330418544,
+   "pairs_a_better": 153,
+   "n_pairs": 153,
+   "locations_a_better": 17,
+   "n_locations": 17
+  }
+ },
+ "frames": {
+  "pooled_curve_psnr_db": [
+   24.404,
+   26.029,
+   26.774,
+   27.278,
+   27.779
+  ],
+  "pooled_fit": [
+   0.0023880249888090237,
+   0.0012622952793564701
+  ],
+  "nlm": {
+   "pooled_psnr_db": 27.618003219317167,
+   "equivalent_art10_frames_pooled": 5.099168037480542,
+   "equivalent_art10_frames_median": 5.318721077929298,
+   "equivalent_art10_frames_quartiles": [
+    3.41,
+    8.0
+   ],
+   "n_locations_beyond_5_measured": 8,
+   "n_locations": 17
+  },
+  "bm3d": {
+   "pooled_psnr_db": 27.77127899267793,
+   "equivalent_art10_frames_pooled": 5.84865502385248,
+   "equivalent_art10_frames_median": 6.123914260657422,
+   "equivalent_art10_frames_quartiles": [
+    4.0,
+    10.22
+   ],
+   "n_locations_beyond_5_measured": 8,
+   "n_locations": 17
+  },
+  "n2n": {
+   "pooled_psnr_db": 28.009544132398986,
+   "equivalent_art10_frames_pooled": 7.483186127229916,
+   "equivalent_art10_frames_median": 8.63020529706386,
+   "equivalent_art10_frames_quartiles": [
+    3.93,
+    21.15
+   ],
+   "n_locations_beyond_5_measured": 8,
+   "n_locations": 17
+  }
+ },
+ "duke": {
+  "input": {
+   "psnr_db": [
+    17.74366918282542,
+    0.38101332672205873
+   ],
+   "ssim": [
+    0.08121904037507663,
+    0.0074770567939019695
+   ],
+   "cnr": [
+    2.6317521544063793,
+    0.6219301523504548
+   ]
+  },
+  "nlm": {
+   "psnr_db": [
+    27.42382730999177,
+    1.8261730289306481
+   ],
+   "ssim": [
+    0.648610501782562,
+    0.05149237102403128
+   ],
+   "cnr": [
+    8.263364805894739,
+    2.9109563159254668
+   ]
+  },
+  "bm3d": {
+   "psnr_db": [
+    27.74774435004221,
+    1.9799691896308167
+   ],
+   "ssim": [
+    0.6744338372394454,
+    0.05366126036570042
+   ],
+   "cnr": [
+    8.253423662746654,
+    3.063043166606741
+   ]
+  },
+  "n2n": {
+   "psnr_db": [
+    26.21800462751571,
+    1.6138288983404763
+   ],
+   "ssim": [
+    0.5830822249917408,
+    0.04653828086418828
+   ],
+   "cnr": [
+    7.2228125684401565,
+    2.1440793707585586
+   ]
+  },
+  "n_eyes": 17,
+  "params_chosen": {
+   "nlm": [
+    0.2
+   ],
+   "bm3d": [
+    0.4
+   ]
+  }
+ },
+ "flow": {
+  "definition": "decorrelation contrast = mean decorrelation in the synthetic vessel minus the mean in the ring of static tissue around it; survival = denoised contrast / raw contrast, per location. 4 frames per location, vessel radius 8 px, 18 rows under the ILM.",
+  "summary": {
+   "alpha 4.0 | input": {
+    "contrast": [
+     0.07860921498607187,
+     0.05554738753775728
+    ],
+    "survival": [
+     1.0,
+     0.0
+    ],
+    "vessel_mean_bias": -0.0014315335189594941
+   },
+   "alpha 4.0 | nlm": {
+    "contrast": [
+     0.08177510166869444,
+     0.05666668726948686
+    ],
+    "survival": [
+     1.2086409014333999,
+     0.8083225959418477
+    ],
+    "vessel_mean_bias": -0.001922854605843039
+   },
+   "alpha 4.0 | bm3d": {
+    "contrast": [
+     0.03816648578161702,
+     0.03647365356109094
+    ],
+    "survival": [
+     0.4877969322034153,
+     0.20589158587540718
+    ],
+    "vessel_mean_bias": -0.001809996717116412
+   },
+   "alpha 4.0 | n2n": {
+    "contrast": [
+     0.010918719310532598,
+     0.010833300173762717
+    ],
+    "survival": [
+     0.18086047669299385,
+     0.1495312326733097
+    ],
+    "vessel_mean_bias": 0.03712742994813358
+   }
+  },
+  "nlm kept": {
+   "ratio_of_mean_contrasts": 1.040273734869169,
+   "locations_below_raw": 9,
+   "n_locations": 17
+  },
+  "bm3d kept": {
+   "ratio_of_mean_contrasts": 0.48552177741985375,
+   "locations_below_raw": 17,
+   "n_locations": 17
+  },
+  "n2n kept": {
+   "ratio_of_mean_contrasts": 0.13889871960262162,
+   "locations_below_raw": 17,
+   "n_locations": 17
+  }
+ },
+ "int8": {
+  "psnr_fp32_db": [
+   30.60268169029182,
+   1.450387744274132
+  ],
+  "psnr_int8_db": [
+   30.574308997131393,
+   1.4441382671625445
+  ],
+  "int8_minus_fp32_db": [
+   -0.028372693160426742,
+   0.016150287906160833
+  ],
+  "int8_against_fp32_output_psnr_db": [
+   53.60275692762711,
+   0.054074361117892426
+  ],
+  "file_mb": {
+   "fp32": 6.858628273010254,
+   "int8": 1.7702054977416992
+  }
+ },
+ "latency": {
+  "bscan_px": [
+   488,
+   760
+  ],
+  "hardware": "arm64 arm macOS-27.2.1-arm64-arm-64bit",
+  "runs": "10 after one warm-up, mean and std in ms",
+  "fp32 | CPUExecutionProvider": [
+   347.041862498736,
+   21.36727889828251
+  ],
+  "fp32 | CoreMLExecutionProvider": [
+   117.78516680351458,
+   2.245158544665095
+  ],
+  "int8 | CPUExecutionProvider": [
+   92.76251240517013,
+   0.5505907316574761
+  ],
+  "int8 | CoreMLExecutionProvider": [
+   146.6109458124265,
+   6.444934428348127
+  ],
+  "bm3d (cpu)": [
+   3189.325679198373,
+   181.4462202141011
+  ]
+ }
+}

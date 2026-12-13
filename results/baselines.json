@@ -1,0 +1,44 @@
+{
+ "nlm": {
+  "best": 0.06,
+  "val_psnr_db": {
+   "0.03": 29.137,
+   "0.045": 29.496,
+   "0.06": 29.549,
+   "0.075": 29.468,
+   "0.09": 29.335,
+   "0.12": 29.034,
+   "0.15": 28.76
+  },
+  "n_val_pairs": 16,
+  "note": "input frame 0 of each validation location against the mean of the other 8"
+ },
+ "bm3d": {
+  "best": 0.12,
+  "val_psnr_db": {
+   "0.03": 28.718,
+   "0.045": 29.164,
+   "0.06": 29.434,
+   "0.075": 29.584,
+   "0.09": 29.662761360766595,
+   "0.12": 29.698570982746016,
+   "0.15": 29.64633596764228,
+   "0.2": 29.48813926652654
+  },
+  "n_val_pairs": 16,
+  "note": "input frame 0 of each validation location against the mean of the other 8"
+ },
+ "bm3d_psd": {
+  "best": 1.0,
+  "val_psnr_db": {
+   "0.1": 28.604188970487193,
+   "0.25": 29.14636663870144,
+   "0.5": 29.369463204286973,
+   "1.0": 29.385908002407483,
+   "2.0": 29.17173161925089
+  },
+  "n_val_pairs": 16,
+  "note": "input frame 0 of each validation location against the mean of the other 8"
+ },
+ "input_val_psnr_db": 27.492565867138815
+}

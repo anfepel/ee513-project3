@@ -1,0 +1,13 @@
+data/
+cache/
+results/*.pt
+__pycache__/
+.pytest_cache/
+.DS_Store
+.venv/
+.ipynb_checkpoints/
+.vscode/
+
+
+latex_report
+

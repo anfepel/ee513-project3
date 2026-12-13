@@ -1,0 +1,28 @@
+{
+ "bscan_px": [
+  488,
+  760
+ ],
+ "hardware": "arm64 arm macOS-27.2.1-arm64-arm-64bit",
+ "runs": "10 after one warm-up, mean and std in ms",
+ "fp32 | CPUExecutionProvider": [
+  347.041862498736,
+  21.36727889828251
+ ],
+ "fp32 | CoreMLExecutionProvider": [
+  117.78516680351458,
+  2.245158544665095
+ ],
+ "int8 | CPUExecutionProvider": [
+  92.76251240517013,
+  0.5505907316574761
+ ],
+ "int8 | CoreMLExecutionProvider": [
+  146.6109458124265,
+  6.444934428348127
+ ],
+ "bm3d (cpu)": [
+  3189.325679198373,
+  181.4462202141011
+ ]
+}

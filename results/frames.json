@@ -1,0 +1,544 @@
+{
+ "definition": "input: frame 0 (file 002); curve: mean of frames 0..m-1, m = 1..5 (files 002-006); reference: mean of frames 5-8 (files 007-010), disjoint from every input. One frame is an ART10 image, itself the average of 10 B-scans.",
+ "locations": {
+  "subject06/loc01": {
+   "curve_psnr_db": [
+    24.44499969482422,
+    26.87299919128418,
+    27.93400001525879,
+    28.67799949645996,
+    29.496999740600586
+   ],
+   "fit_a": 0.003027882146203559,
+   "fit_b": 0.0005643651690412763,
+   "nlm": {
+    "psnr_db": 28.761590033445867,
+    "equivalent_frames_interp": 4.092282037430991,
+    "flag": "",
+    "equivalent_frames_fit": 3.9549024447437673
+   },
+   "bm3d": {
+    "psnr_db": 28.96092305403439,
+    "equivalent_frames_interp": 4.320799491465625,
+    "flag": "",
+    "equivalent_frames_fit": 4.289156014497695
+   },
+   "n2n": {
+    "psnr_db": 29.05111250402023,
+    "equivalent_frames_interp": 4.428344760738507,
+    "flag": "",
+    "equivalent_frames_fit": 4.453876849112646
+   }
+  },
+  "subject06/loc02": {
+   "curve_psnr_db": [
+    22.496000289916992,
+    24.128000259399414,
+    24.716999053955078,
+    25.06999969482422,
+    25.68899917602539
+   ],
+   "fit_a": 0.003501338197175047,
+   "fit_b": 0.0021368703124058793,
+   "nlm": {
+    "psnr_db": 24.455497867937016,
+    "equivalent_frames_interp": 2.5056923172129,
+    "flag": "",
+    "equivalent_frames_fit": 2.4183715664007424
+   },
+   "bm3d": {
+    "psnr_db": 24.511132446806148,
+    "equivalent_frames_interp": 2.6034880484711085,
+    "flag": "",
+    "equivalent_frames_fit": 2.497067294973185
+   },
+   "n2n": {
+    "psnr_db": 24.580942587856747,
+    "equivalent_frames_interp": 2.7316192987011507,
+    "flag": "",
+    "equivalent_frames_fit": 2.601780629344535
+   }
+  },
+  "subject06/loc03": {
+   "curve_psnr_db": [
+    26.041000366210938,
+    27.836000442504883,
+    28.631000518798828,
+    29.1560001373291,
+    29.54800033569336
+   ],
+   "fit_a": 0.0017071954844890243,
+   "fit_b": 0.0007862472270266029,
+   "nlm": {
+    "psnr_db": 30.00161291035747,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 8.000674096700953
+   },
+   "bm3d": {
+    "psnr_db": 30.207472654674476,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 10.216391380665247
+   },
+   "n2n": {
+    "psnr_db": 30.619981225800394,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 21.15001731382215
+   }
+  },
+  "subject06/loc04": {
+   "curve_psnr_db": [
+    21.400999069213867,
+    22.67799949645996,
+    23.29400062561035,
+    23.839000701904297,
+    24.10099983215332
+   ],
+   "fit_a": 0.0041333386786881945,
+   "fit_b": 0.003181665934458298,
+   "nlm": {
+    "psnr_db": 24.44954467588274,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 10.132477087710596
+   },
+   "bm3d": {
+    "psnr_db": 24.63333590119991,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 15.947176728417446
+   },
+   "n2n": {
+    "psnr_db": 24.93300778686912,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 138.843838833315
+   }
+  },
+  "subject06/loc05": {
+   "curve_psnr_db": [
+    25.934999465942383,
+    27.384000778198242,
+    27.9950008392334,
+    28.73200035095215,
+    29.60099983215332
+   ],
+   "fit_a": 0.001688348108800787,
+   "fit_b": 0.0009086008820961321,
+   "nlm": {
+    "psnr_db": 29.155611685306518,
+    "equivalent_frames_interp": 4.459978002571524,
+    "flag": "",
+    "equivalent_frames_fit": 5.517213286452268
+   },
+   "bm3d": {
+    "psnr_db": 29.265388486368686,
+    "equivalent_frames_interp": 4.587456029778737,
+    "flag": "",
+    "equivalent_frames_fit": 6.123914260657422
+   },
+   "n2n": {
+    "psnr_db": 29.56939151941127,
+    "equivalent_frames_interp": 4.95981774210543,
+    "flag": "",
+    "equivalent_frames_fit": 8.63020529706386
+   }
+  },
+  "subject06/loc06": {
+   "curve_psnr_db": [
+    26.589000701904297,
+    28.476999282836914,
+    29.527999877929688,
+    30.084999084472656,
+    30.679000854492188
+   ],
+   "fit_a": 0.001648164080989909,
+   "fit_b": 0.0005601697731745914,
+   "nlm": {
+    "psnr_db": 29.32686282626471,
+    "equivalent_frames_interp": 2.7761202256904074,
+    "flag": "",
+    "equivalent_frames_fit": 2.713103188867601
+   },
+   "bm3d": {
+    "psnr_db": 29.488300145823374,
+    "equivalent_frames_interp": 2.9544986507469626,
+    "flag": "",
+    "equivalent_frames_fit": 2.917747691579469
+   },
+   "n2n": {
+    "psnr_db": 29.538202573924963,
+    "equivalent_frames_interp": 3.0159605141370043,
+    "flag": "",
+    "equivalent_frames_fit": 2.985684609091293
+   }
+  },
+  "subject06/loc07": {
+   "curve_psnr_db": [
+    25.7450008392334,
+    27.194000244140625,
+    27.739999771118164,
+    28.007999420166016,
+    28.56999969482422
+   ],
+   "fit_a": 0.001517639858938296,
+   "fit_b": 0.0011522762338547754,
+   "nlm": {
+    "psnr_db": 27.896434412269905,
+    "equivalent_frames_interp": 3.548444935185354,
+    "flag": "",
+    "equivalent_frames_fit": 3.223082771839201
+   },
+   "bm3d": {
+    "psnr_db": 27.973466771479977,
+    "equivalent_frames_interp": 3.8540976027473683,
+    "flag": "",
+    "equivalent_frames_fit": 3.4310165623165694
+   },
+   "n2n": {
+    "psnr_db": 28.130117922149992,
+    "equivalent_frames_interp": 4.198754824868653,
+    "flag": "",
+    "equivalent_frames_fit": 3.933374110034772
+   }
+  },
+  "subject06/loc08": {
+   "curve_psnr_db": [
+    25.01799964904785,
+    26.801000595092773,
+    27.71299934387207,
+    28.636999130249023,
+    29.486000061035156
+   ],
+   "fit_a": 0.002426243361777506,
+   "fit_b": 0.0007771495364427147,
+   "nlm": {
+    "psnr_db": 28.803864267074076,
+    "equivalent_frames_interp": 4.179160357773012,
+    "flag": "",
+    "equivalent_frames_fit": 4.493586114212607
+   },
+   "bm3d": {
+    "psnr_db": 28.996293178897027,
+    "equivalent_frames_interp": 4.395959373755531,
+    "flag": "",
+    "equivalent_frames_fit": 5.024829730467766
+   },
+   "n2n": {
+    "psnr_db": 29.074561021217757,
+    "equivalent_frames_interp": 4.48732460158225,
+    "flag": "",
+    "equivalent_frames_fit": 5.270469399332664
+   }
+  },
+  "subject06/loc09": {
+   "curve_psnr_db": [
+    24.04400062561035,
+    25.391000747680664,
+    25.716999053955078,
+    25.99799919128418,
+    26.134000778198242
+   ],
+   "fit_a": 0.0018795210861481926,
+   "fit_b": 0.002033870419790504,
+   "nlm": {
+    "psnr_db": 27.13220052644092,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": Infinity
+   },
+   "bm3d": {
+    "psnr_db": 27.293688518189438,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": Infinity
+   },
+   "n2n": {
+    "psnr_db": 27.741695894606693,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": Infinity
+   }
+  },
+  "subject06/loc10": {
+   "curve_psnr_db": [
+    24.518999099731445,
+    25.989999771118164,
+    26.540000915527344,
+    26.849000930786133,
+    27.13800048828125
+   ],
+   "fit_a": 0.001976453369901808,
+   "fit_b": 0.0015508315803372734,
+   "nlm": {
+    "psnr_db": 27.632698505990554,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 11.36321875759382
+   },
+   "bm3d": {
+    "psnr_db": 27.738089497735153,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 14.907305928431525
+   },
+   "n2n": {
+    "psnr_db": 28.05145502931746,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 128.38560796970378
+   }
+  },
+  "subject06/loc11": {
+   "curve_psnr_db": [
+    25.386999130249023,
+    26.947999954223633,
+    28.281999588012695,
+    29.143999099731445,
+    29.922000885009766
+   ],
+   "fit_a": 0.002287630974723235,
+   "fit_b": 0.0006819034690812325,
+   "nlm": {
+    "psnr_db": 28.58666304419613,
+    "equivalent_frames_interp": 3.320780546199939,
+    "flag": "",
+    "equivalent_frames_fit": 3.2553650728614025
+   },
+   "bm3d": {
+    "psnr_db": 28.737165863775374,
+    "equivalent_frames_interp": 3.4918761354809935,
+    "flag": "",
+    "equivalent_frames_fit": 3.4895585714830375
+   },
+   "n2n": {
+    "psnr_db": 28.776330193839886,
+    "equivalent_frames_interp": 3.5378266615149885,
+    "flag": "",
+    "equivalent_frames_fit": 3.5546638377527238
+   }
+  },
+  "subject06/loc12": {
+   "curve_psnr_db": [
+    25.468000411987305,
+    27.139999389648438,
+    27.999000549316406,
+    28.804000854492188,
+    29.214000701904297
+   ],
+   "fit_a": 0.002021848082057089,
+   "fit_b": 0.0008510219783689619,
+   "nlm": {
+    "psnr_db": 29.41728249475485,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 6.9106068673246694
+   },
+   "bm3d": {
+    "psnr_db": 29.64700243826686,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 8.653195887059228
+   },
+   "n2n": {
+    "psnr_db": 30.005179063064528,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 13.680898203340735
+   }
+  },
+  "subject06/loc13": {
+   "curve_psnr_db": [
+    25.83099937438965,
+    26.881999969482422,
+    27.950000762939453,
+    28.53499984741211,
+    29.290000915527344
+   ],
+   "fit_a": 0.0017063373019609008,
+   "fit_b": 0.0009895018392104562,
+   "nlm": {
+    "psnr_db": 28.8262294242648,
+    "equivalent_frames_interp": 4.359175455551113,
+    "flag": "",
+    "equivalent_frames_fit": 5.318721077929298
+   },
+   "bm3d": {
+    "psnr_db": 28.812097185865824,
+    "equivalent_frames_interp": 4.341008189704574,
+    "flag": "",
+    "equivalent_frames_fit": 5.248846895300252
+   },
+   "n2n": {
+    "psnr_db": 29.05214273636112,
+    "equivalent_frames_interp": 4.660132564324787,
+    "flag": "",
+    "equivalent_frames_fit": 6.7073296825691955
+   }
+  },
+  "subject06/loc14": {
+   "curve_psnr_db": [
+    25.13800048828125,
+    26.839000701904297,
+    27.547000885009766,
+    28.082000732421875,
+    28.82900047302246
+   ],
+   "fit_a": 0.0020902192511068653,
+   "fit_b": 0.0009970421471932722,
+   "nlm": {
+    "psnr_db": 27.93336371575854,
+    "equivalent_frames_interp": 3.6930284542076235,
+    "flag": "",
+    "equivalent_frames_fit": 3.413402642987179
+   },
+   "bm3d": {
+    "psnr_db": 28.183393453958757,
+    "equivalent_frames_interp": 4.123102690693164,
+    "flag": "",
+    "equivalent_frames_fit": 4.001815591516672
+   },
+   "n2n": {
+    "psnr_db": 28.133424308736235,
+    "equivalent_frames_interp": 4.062055678605801,
+    "flag": "",
+    "equivalent_frames_fit": 3.871492095391459
+   }
+  },
+  "subject06/loc15": {
+   "curve_psnr_db": [
+    23.42300033569336,
+    26.027999877929688,
+    26.69700050354004,
+    27.586999893188477,
+    28.19700050354004
+   ],
+   "fit_a": 0.003720023379493463,
+   "fit_b": 0.0007890444718663452,
+   "nlm": {
+    "psnr_db": 28.21591395422932,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 5.174023631214834
+   },
+   "bm3d": {
+    "psnr_db": 28.61478468463745,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 6.341144857458985
+   },
+   "n2n": {
+    "psnr_db": 29.185311808211498,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 8.914655548782546
+   }
+  },
+  "subject06/loc16": {
+   "curve_psnr_db": [
+    24.0310001373291,
+    25.790000915527344,
+    26.551000595092773,
+    27.013999938964844,
+    27.02199935913086
+   ],
+   "fit_a": 0.0025390075275540697,
+   "fit_b": 0.001395700376454019,
+   "nlm": {
+    "psnr_db": 27.424846847741392,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 6.138512628787662
+   },
+   "bm3d": {
+    "psnr_db": 27.606405692108275,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 7.477805009775573
+   },
+   "n2n": {
+    "psnr_db": 27.899116507858366,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 11.212732267917525
+   }
+  },
+  "subject06/loc17": {
+   "curve_psnr_db": [
+    23.204999923706055,
+    24.43400001525879,
+    25.32699966430664,
+    25.327999114990234,
+    26.040000915527344
+   ],
+   "fit_a": 0.0027257018467389737,
+   "fit_b": 0.0021029022834391595,
+   "nlm": {
+    "psnr_db": 26.638318342805974,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 41.52415675835889
+   },
+   "bm3d": {
+    "psnr_db": 26.74191014559279,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": 187.6256189241801
+   },
+   "n2n": {
+    "psnr_db": 27.201149300450254,
+    "equivalent_frames_interp": 5.0,
+    "flag": ">",
+    "equivalent_frames_fit": Infinity
+   }
+  }
+ },
+ "summary": {
+  "pooled_curve_psnr_db": [
+   24.404,
+   26.029,
+   26.774,
+   27.278,
+   27.779
+  ],
+  "pooled_fit": [
+   0.0023880249888090237,
+   0.0012622952793564701
+  ],
+  "nlm": {
+   "pooled_psnr_db": 27.618003219317167,
+   "equivalent_art10_frames_pooled": 5.099168037480542,
+   "equivalent_art10_frames_median": 5.318721077929298,
+   "equivalent_art10_frames_quartiles": [
+    3.41,
+    8.0
+   ],
+   "n_locations_beyond_5_measured": 8,
+   "n_locations": 17
+  },
+  "bm3d": {
+   "pooled_psnr_db": 27.77127899267793,
+   "equivalent_art10_frames_pooled": 5.84865502385248,
+   "equivalent_art10_frames_median": 6.123914260657422,
+   "equivalent_art10_frames_quartiles": [
+    4.0,
+    10.22
+   ],
+   "n_locations_beyond_5_measured": 8,
+   "n_locations": 17
+  },
+  "n2n": {
+   "pooled_psnr_db": 28.009544132398986,
+   "equivalent_art10_frames_pooled": 7.483186127229916,
+   "equivalent_art10_frames_median": 8.63020529706386,
+   "equivalent_art10_frames_quartiles": [
+    3.93,
+    21.15
+   ],
+   "n_locations_beyond_5_measured": 8,
+   "n_locations": 17
+  }
+ }
+}
